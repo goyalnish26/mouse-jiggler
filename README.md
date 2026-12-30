@@ -22,8 +22,11 @@ A lightweight (~214 KB), zero-dependency native Windows desktop app built in Rus
 
 ## Quick Start (How to Run)
 
-### Option 1: Using the prebuilt `.exe` (Easiest)
-If someone shared `mouse-jiggler.exe` with you (or you downloaded it from **Releases**):
+### Option 1: Download the prebuilt `.exe` (Easiest)
+No Rust or setup needed — just download and run:
+
+- **[Download `mouse-jiggler.exe` (Latest Release)](https://github.com/goyalnish26/mouse-jiggler/releases/latest/download/mouse-jiggler.exe)** — `v1` · ~214 KB · Windows 10/11
+- Browse all releases: https://github.com/goyalnish26/mouse-jiggler/releases
 
 1. Save `mouse-jiggler.exe` anywhere convenient (e.g., `Desktop` or `Documents`).
 2. Double-click `mouse-jiggler.exe`.

@@ -1,0 +1,11 @@
+[package]
+name = "mouse-jiggler"
+version = "0.1.0"
+edition = "2021"
+description = "Idle-aware Windows mouse jiggler and keep-awake CLI utility"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+codegen-units = 1
